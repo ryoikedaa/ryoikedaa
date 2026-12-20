@@ -1,7 +1,7 @@
 # Ryo Ikeda
 i attempt to write good software
 
-learn more about me on [my personal website](http://ryoikeda.tech)
+learn more about [me](http://ryoikeda.tech)
 
 ryoikeda [at] umich [dot] edu
 
